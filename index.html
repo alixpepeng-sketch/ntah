@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JOLLYN - Street Artist</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        background: 
+            linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+            url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=1313') center/cover fixed;
+        font-family: 'Bebas Neue', sans-serif;
+        color: #fff;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow-x: hidden;
+    }
+
+    .graffiti-wall {
+        background: #2a2a2a;
+        border: 8px solid #111;
+        box-shadow: 0 0 30px rgba(255,255,0,0.3), inset 0 0 50px rgba(0,0,0,0.5);
+        width: 90%;
+        max-width: 700px;
+        padding: 40px 20px;
+        text-align: center;
+        position: relative;
+        transform: rotate(-1deg);
+    }
+
+    .graffiti-wall::before {
+        content: "";
+        position: absolute;
+        top: -15px; left: -15px; right: -15px; bottom: -15px;
+        background: repeating-linear-gradient(
+            45deg, #444 0px, #444 10px, #333 10px, #333 20px
+        );
+        z-index: -1;
+        filter: blur(2px);
+    }
+
+    h1 {
+        font-family: 'Permanent Marker', cursive;
+        font-size: 5rem;
+        background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 4px 4px 0 #000, 8px 8px 0 rgba(0,0,0,0.5);
+        transform: rotate(-3deg);
+        margin-bottom: 10px;
+        letter-spacing: 3px;
+    }
+
+    .tagline {
+        font-size: 1.5rem;
+        color: #ffcc00;
+        text-shadow: 2px 2px 0 #000;
+        margin-bottom: 30px;
+        transform: rotate(1deg);
+    }
+
+    .sticker {
+        background: #ff0044;
+        color: #000;
+        display: inline-block;
+        padding: 10px 20px;
+        margin: 10px;
+        transform: rotate(-5deg);
+        border: 3px dashed #000;
+        font-size: 1.2rem;
+        box-shadow: 3px 3px 0 #000;
+        transition: 0.2s;
+    }
+    .sticker:nth-child(2n) {
+        background: #00ff88;
+        transform: rotate(4deg);
+    }
+    .sticker:hover {
+        transform: rotate(0deg) scale(1.1);
+    }
+
+    .bio {
+        margin-top: 30px;
+        font-family: Arial, sans-serif;
+        font-size: 1rem;
+        line-height: 1.6;
+        background: rgba(0,0,0,0.6);
+        padding: 20px;
+        border-left: 5px solid #ff00ff;
+        text-align: left;
+    }
+
+    .spray {
+        position: absolute;
+        width: 100px; height: 100px;
+        background: radial-gradient(circle, rgba(255,255,0,0.4) 0%, transparent 70%);
+        border-radius: 50%;
+        top: 20px; right: 20px;
+        pointer-events: none;
+    }
+    
+    @media (max-width: 600px) {
+        h1 { font-size: 3rem; }
+        .tagline { font-size: 1.2rem; }
+    }
+</style>
+</head>
+<body>
+    <div class="graffiti-wall">
+        <div class="spray"></div>
+        
+        <h1>JOLLYN</h1>
+        <p class="tagline">ARTIS JALAN | SPRAY & PRAY</p>
+
+        <div>
+            <span class="sticker">SKETSA</span>
+            <span class="sticker">BERISIK</span>
+            <span class="sticker">NO RULES</span>
+        </div>
+
+        <div class="bio">
+            <b>TENTANG JOLLYN:</b><br>
+            aku adalah seorang penyani jalanan yang berhasil menjadi artis terkenal di jalanan
+            <br><br>
+            <b>IG: @jollyn.stress</b> | <b>YT: Jollyn gila</b>
+        </div>
+    </div>
+</body>
+</html>
